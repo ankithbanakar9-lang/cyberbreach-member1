@@ -38,7 +38,7 @@ public class LoginServlet extends HttpServlet {
                                                                                                                           session.setAttribute("agent", agent);
 
                                                                                                                                       response.sendRedirect(
-                                                                                                                                                      request.getContextPath() + "/login.jsp?login=success"
+                                                                                                                                                      request.getContextPath() + "/dashboard.jsp"
                                                                                                                                                                   );
                                                                                                                                                                           } else {
                                                                                                                                                                                       response.sendRedirect(
