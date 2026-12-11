@@ -24,6 +24,12 @@ public class DBConnection {
                                                                                                     );
                                                                                                             }
 
-                                                                                                                    return DriverManager.getConnection(URL, USER, PASSWORD);
+                                                                                                                    try {
+                                                                                                                        Class.forName("org.mariadb.jdbc.Driver");
+                                                                                                                        } catch (ClassNotFoundException e) {
+                                                                                                                            throw new SQLException("MariaDB JDBC driver not found.", e);
+                                                                                                                            }
+
+                                                                                                                            return DriverManager.getConnection(URL, USER, PASSWORD);
                                                                                                                         }
                                                                                                                         }
