@@ -45,6 +45,7 @@ footer{text-align:center;color:#71839e;padding:35px}
 
 <section class="profile">
 <h2>Agent Profile</h2>
+<p><a href="<%=request.getContextPath()%>/profile" style="color:#38bdf8;">✏️ Edit Profile</a></p>
 <div class="stats">
 <div class="stat"><small>AGENT ID</small><h2>#<%=agent.getAgentId()%></h2></div>
 <div class="stat"><small>USERNAME</small><h2><%=agent.getUsername()%></h2></div>
@@ -56,10 +57,10 @@ footer{text-align:center;color:#71839e;padding:35px}
 
 <h2 class="section">Mission Control</h2>
 <section class="modules">
-<div class="module"><h3>Network Defense</h3><p>Build and manage your network topology.</p></div>
-<div class="module"><h3>Tool Market</h3><p>Explore tools for your defense strategy.</p></div>
-<div class="module"><h3>Breach Simulation</h3><p>Test your skills in a safe simulated environment.</p></div>
-<div class="module"><h3>Leaderboard</h3><p>Track your performance and agent ranking.</p></div>
+<a class="module" href="<%=request.getContextPath()%>/network-defense.jsp"><h3>Network Defense</h3><p>Build and manage your network topology.</p></a>
+<a class="module" href="<%=request.getContextPath()%>/tool-market.jsp"><h3>Tool Market</h3><p>Explore tools for your defense strategy.</p></a>
+<a class="module" href="<%=request.getContextPath()%>/breach-simulation.jsp"><h3>Breach Simulation</h3><p>Test your skills in a safe simulated environment.</p></a>
+<a class="module" href="<%=request.getContextPath()%>/leaderboard.jsp"><h3>Leaderboard</h3><p>Track your performance and agent ranking.</p></a>
 </section>
 </main>
 <footer>CYBERBREACH | Interactive Network Defense Simulator</footer>
